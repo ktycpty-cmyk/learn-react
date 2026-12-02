@@ -1,8 +1,13 @@
+import Counter from "./components/Counter";
+import GameCard from "./components/GameCard";
+import Greeting from "./components/Greeting";
 
 function App() {
   return (
     <div className="App">
-      Hello world
+      <GameCard />
+      <Greeting/>
+      <Counter/>
     </div>
   );
 }
