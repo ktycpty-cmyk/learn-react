@@ -1,6 +1,22 @@
+/* 12/2 */
+
 .game-card{
   border: 1px solid #000000;
   margin: 8px;
   padding: 12px 24px;
   background-color: cyan;
+  display: inline-block;
+}
+
+.tier-silver{
+  background-color: silver;
+}
+.tier-gold{
+  background-color: gold;
+}
+.tier-diamond{
+  background-color: aqua;
+}
+.tier-challenger{
+  background-color: lightcyan;
 }

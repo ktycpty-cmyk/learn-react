@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from "react";
 
+// 12/2
 const Counter = () => {
   //logic
   //let num = 0;
@@ -15,7 +16,7 @@ const Counter = () => {
     setNum(num > 0 ? num - 1 : num);
     console.log("debind", num);
   };
-
+  // state는 변수와 함수를 제공
   // useEffect: state의 변경이 일어나면 실행할 로직
 
   useEffect(() => {
